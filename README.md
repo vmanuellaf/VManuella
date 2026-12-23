@@ -2,7 +2,7 @@
 
 # Olá! Eu sou a Vitória 
 
-*Estudante de programação | Desenvolvedora em formação**
+*Estudante de programação | Desenvolvedora em formação*
 
 Seja bem-vindo(a) ao meu GitHub!
 
